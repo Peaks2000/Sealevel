@@ -1,0 +1,15 @@
+name: Sealevel
+version: '1.0.0'
+main: dev.sealevel.SealevelPlugin
+api-version: '1.21'
+description: Raise the sea level of a world, and put it back again.
+commands:
+  sealevel:
+    description: Raise the sea level or restore it.
+    usage: "/<command> <y | default | status> [world]"
+    permission: sealevel.use
+    permission-message: Only operators can change the sea level.
+permissions:
+  sealevel.use:
+    description: Allows changing the sea level.
+    default: op

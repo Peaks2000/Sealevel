@@ -1,0 +1,4 @@
+# The flood is spread over many ticks so the server stays responsive.
+# A tick lasts 50 ms. Lower these numbers if the server lags during a flood.
+max-millis-per-tick: 20
+max-block-changes-per-tick: 8000
